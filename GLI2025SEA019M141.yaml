@@ -273,19 +273,19 @@ netcdf_variables:
     valid_min: ''
     vocabulary: http://vocab.nerc.ac.uk/collection/OG1/current/TEMPDOXY/
   conductivity:
-    accuracy: 0.0003
+    accuracy: 0.003
     coordinates: time depth latitude longitude
     instrument: instrument_ctd
     long_name: Electrical conductivity
     observation_type: measured
     precision: ''
     replaceName: CNDC
-    resolution: 1.0e-05
+    resolution: 0.0001
     source: LEGATO_CONDUCTIVITY
     standard_name: sea_water_electrical_conductivity
     units: mS cm-1
     unitsvocabulary: http://vocab.nerc.ac.uk/collection/P06/current/UECA/
-    valid_max: 8.5
+    valid_max: 85.0
     valid_min: 0.0
     vocabulary: http://vocab.nerc.ac.uk/collection/OG1/current/CNDC/
   interpolate: false
